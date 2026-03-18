@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Series de Fourier</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #DCEAFF; /* Azul noche profunda */
+            margin: 0;
+            padding: 0;
+            color: #F2F2F2;
+        }
+
+        .container {
+            width: 60%;
+            margin: 50px auto;
+            background: #FFFFFF;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.5);
+            border: 1px solid #2E3B4E;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0A74DA;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #1F1F1F;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: 1px solid #D6E0F0;
+            font-size: 15px;
+        }
+
+        button {
+            margin-top: 30px;
+            width: 100%;
+            padding: 14px;
+            background: #0A74DA;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #084C9E;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Calculadora de Series de Fourier</h1>
+
+        <form action="/procesar" method="POST">
+            <label>Función f(x):</label>
+            <input type="text" name="funcion" placeholder="Ejemplo: sin(x)" required>
+
+            <label>Valor de L (intervalo -L a L):</label>
+            <input type="text" name="L" placeholder="Ejemplo: pi o 3.14" required>
+
+            <label>Número de términos N:</label>
+            <input type="number" name="N" min="1" required>
+
+            <button type="submit">Calcular Serie</button>
+        </form>
+    </div>
+</body>
+</html>
